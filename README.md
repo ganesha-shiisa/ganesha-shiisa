@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello! I'm Ganesha
+# Hello! I'm Ganesha Shiisa
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=58A6FF&center=true&vCenter=true&width=550&lines=Simple+is+best.;Less+is+more.;Action+brings+discovery.;Try,+fail,+and+refactor.;Keep+moving,+keep+coding.;Try+everything,+learn+everyday.)](https://git.io/typing-svg)
 
